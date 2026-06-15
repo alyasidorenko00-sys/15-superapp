@@ -1,0 +1,29 @@
+{
+  "habits": [
+    {
+      "id": 1,
+      "name": "Спать",
+      "created_at": "2026-06-15",
+      "completions": {
+        "2026-06-15": "completed"
+      }
+    },
+    {
+      "id": 3,
+      "name": "ронплорло",
+      "created_at": "2026-06-15",
+      "completions": {
+        "2026-06-15": "completed"
+      }
+    },
+    {
+      "id": 4,
+      "name": "шгрншг",
+      "created_at": "2026-06-15",
+      "completions": {
+        "2026-06-15": "skipped"
+      }
+    }
+  ],
+  "next_id": 5
+}
